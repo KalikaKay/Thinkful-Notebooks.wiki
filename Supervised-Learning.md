@@ -1,6 +1,6 @@
 # Project Requirements
 
-The goal of the Capstone Two Thinkful project is to use and professional present our new skills. Peer (or future peer) reviews are inclusive in all Thinkful Capstone projects, this one is no exception. 
+The goal of the Capstone Two Thinkful project is to use and professional present our skills. Peer (or future peer) reviews are inclusive in all Thinkful Capstone projects, this one is no exception. 
 
 I will be using the [Telecom](https://www.kaggle.com/zagarsuren/telecom-churn-dataset-ibm-watson-analytics) dataset on churn that is available on Kaggle. 
 
