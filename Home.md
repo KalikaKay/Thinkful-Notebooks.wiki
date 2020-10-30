@@ -1,5 +1,9 @@
 # Capstone Two Project Requirements
-(submitted by Hao Tran)
+
+The goal of the Capstone Two Thinkful project is to use and professional present our new skills. Peer (or future peer) reviews are inclusive in all Thinkful Capstone projects, this one is no exception. 
+
+The project will include examples from knn, svm, gradient boosting, logistic, decision tree, random forest modelings. Classification reports should be included for all models samples. Examples of class balancing should be shown. See the resample method on sklearn for details.
+
 1. Data exploration & visualization
 2. Holdout (splitting data)
 3. SelectKbest
