@@ -20,4 +20,4 @@ Kaggle's advantage is just faster and easier access.
 
 This work is for a presentation. I might want to download it and hand it off to a hiring team as part of a portfolio. 
 
-I'll be using Google Colab to present my work, knowing that switching to Kaggle is an option if I run into too man snags. 
+I'll be using Google Colab to present my work, knowing that switching to Kaggle is an option if I run into too many snags. 
