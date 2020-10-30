@@ -1,4 +1,4 @@
-# Capstone Two Project Requirements
+# Project Requirements
 
 The goal of the Capstone Two Thinkful project is to use and professional present our new skills. Peer (or future peer) reviews are inclusive in all Thinkful Capstone projects, this one is no exception. 
 
