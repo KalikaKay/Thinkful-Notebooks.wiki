@@ -14,4 +14,4 @@ Train refers to the training portion of the dataset.
 
 Test refers to the test portion of the dataset.
 
-Camel case. 
+Using camel case. 
