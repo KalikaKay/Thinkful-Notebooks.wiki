@@ -10,24 +10,13 @@ As always, proper naming conventions should be used for all coding blocks. Class
  
 1. Data exploration & visualization
 2. Holdout (splitting data)
-3. SelectKbest: performed for all models.  (knn, svm, gradient boosting, logistic, decision tree, random forest modelings)
-     - gridsearchCV
-     - Decision tree model
+3. Featuring Engineering uses both SelectKBest and PCA.
+4. Use the same features for all models.
+5. Perform the following for the knn, svm, gradient boosting, logistic, decision tree, and random forest classification models 
+     + gridsearchCV
          + Cross validation
          + Confusion matrix
          + Classification_report
-      - Random forest model
-         + Cross validation
-         + Confusion matrix
-         + Classification_report
-4. PCA: performed for all models.  (knn, svm, gradient boosting, logistic, decision tree, random forest modelings)
-     - gridsearchCV
-     - Decision tree model
-         + Cross validation
-         + Confusion matrix
-         + Classification_report
-      - Random forest model
-         + Cross validation
-         + Confusion matrix
-         + Classification_report
-5. Do the write-up analysis and conclusions, make sure that you include time execution for the models.    
++ time execution
+6. Write-up analysis and conclusions
+7. time execution comparison    
