@@ -13,10 +13,11 @@ As always, proper naming conventions should be used for all coding blocks. Class
 3. Featuring Engineering uses both SelectKBest and PCA.
 4. Use the same features for all models.
 5. Perform the following for the knn, svm, gradient boosting, logistic, decision tree, and random forest classification models:
-         + gridsearchCV
-         + Cross validation
-         + Confusion matrix
-         + Classification_report
-         + time execution
+        
+*          + gridsearchCV
+*          + Cross validation
+*          + Confusion matrix
+*          + Classification_report
+*          + time execution
 6. Write-up analysis and conclusions
 7. time execution comparison
