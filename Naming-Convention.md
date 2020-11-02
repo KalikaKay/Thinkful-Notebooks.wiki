@@ -4,8 +4,6 @@ The answer to the long time problem that has me up all night worrying is to name
 
 `#Prediction Variables`
 
-`train[Model]`
-
 `test[Model] `
 
 [Model] is a three letter abbreviation for the model that I'm referencing. 
