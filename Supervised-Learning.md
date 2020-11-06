@@ -21,3 +21,6 @@ As always, proper naming conventions should be used for all coding blocks. Class
 *          + time execution
 6. Write-up analysis and conclusions
 7. time execution comparison
+
+Notebook Available at: 
+https://github.com/KalikaKay/Thinkful-Notebooks/blob/main/Supervised_Learning_Model_Selection.ipynb
