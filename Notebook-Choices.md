@@ -25,4 +25,5 @@ These are my observations.
 ## Jupyter w/ Anaconda
 * [Local Installation](https://docs.anaconda.com/anaconda/navigator/).
 * Resource limits are based on your device(s).
+* Also has a package version called JupyterLab.
  
